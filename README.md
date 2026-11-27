@@ -83,5 +83,4 @@ This project was developed to practice software development skills, understand a
 
 Murali Krishna
 
-[GitHub](https://github.com/)
 
